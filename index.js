@@ -28,4 +28,4 @@ const userSchema = new mongoose.Schema(
       age: 48,
     }
    );
-   
+   user1.save();
