@@ -7,7 +7,7 @@ main()
   .catch((err) => console.log(err));
 
 async function main() {
- await mongoose.connect('mongodb://127.0.0.1:27017/test');
+ await mongoose.connect('mongodb://127.0.0.1:27017/amazon');
 }
 
 const bookSchema = mongoose.Schema({
@@ -20,4 +20,21 @@ const bookSchema = mongoose.Schema({
   price: {
     type: Number,
   },
+});
+
+const Book = mongoose.model("Book", bookSchema);
+
+let book1 = new Book({
+  title: "Mathematics XII",
+  author: "RD sharma",
+  price: 1200,
+});
+
+book1
+.save()
+.then((res) => {
+  console.log(res);
+})
+.catch((err) => {
+  console.log(err);
 });
