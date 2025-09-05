@@ -9,3 +9,15 @@ main()
 async function main() {
  await mongoose.connect('mongodb://127.0.0.1:27017/test');
 }
+
+const bookSchema = mongoose.Schema({
+  title: {
+    type: String,
+  },
+  author: {
+    type: String,
+  },
+  price: {
+    type: Number,
+  },
+});
