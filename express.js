@@ -57,6 +57,9 @@ newChat.save().then((res) =>{
 res.redirect("/chats");
 });
 
+
+
+
 app.get("/" , (req, res) => {
   res.send("root is working");
 });
