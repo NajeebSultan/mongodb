@@ -11,5 +11,6 @@ body{
 .msg{
   background-color: dodgerblue;
   color: white;
+  padding: 5px 7px;
 }
 
